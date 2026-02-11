@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "products": "Ürünler",
+    "services": "Hizmetler",
+    "marketplace": "Mağazalar",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title": "Her dikişte zarafet",
+    "subtitle": "Zamansız kadın güzelliğini kutlayan el yapımı geleneksel ve milli elbiseler",
+    "cta_products": "Ürünleri Gör",
+    "cta_contact": "İletişim"
+  },
+  "about": {
+    "title": "Hakkımızda",
+    "subtitle": "2021'den beri güzellik yaratıyoruz",
+    "description": "YATT Fotima Ibragimovna, geleneksel ve milli elbiselerde uzmanlaşmış bir kadın giyim atölyesidir. Buhara'da bulunan atölyemizde, asırlık dikiş geleneklerini modern zarafetle birleştirerek zengin kültürel mirasımızı kutlayan benzersiz parçalar yaratıyoruz.",
+    "established": "2021'de kuruldu"
+  },
+  "categories": {
+    "title": "Koleksiyonlarımız",
+    "subtitle": "Özenle seçilmiş kategorilerimizi keşfedin",
+    "national": "Milli Elbiseler",
+    "modern": "Modern Elbiseler",
+    "sets": "İkili Takımlar",
+    "accessories": "Aksesuarlar"
+  },
+  "whyUs": {
+    "title": "Neden bizi seçmelisiniz",
+    "subtitle": "Her detayda kaliteli işçilik",
+    "quality": {
+      "title": "Premium Kalite",
+      "description": "Yalnızca en iyi kumaşları ve malzemeleri kullanıyoruz"
+    },
+    "custom": {
+      "title": "Özel Ölçü",
+      "description": "Bireysel ölçülerle mükemmel oturuş garantisi"
+    },
+    "traditional": {
+      "title": "Geleneksel Stil",
+      "description": "Kültürel mirasımızı onurlandıran otantik tasarımlar"
+    },
+    "detail": {
+      "title": "Özenli Detaylar",
+      "description": "Her dikiş hassasiyet ve sevgiyle yapılır"
+    }
+  },
+  "bestSellers": {
+    "title": "En Çok Satanlar",
+    "subtitle": "En sevilen parçalarımız"
+  },
+  "testimonials": {
+    "title": "Müşterilerimiz ne diyor",
+    "subtitle": "Memnun müşterilerden gerçek hikayeler"
+  },
+  "faq": {
+    "title": "Sık Sorulan Sorular",
+    "subtitle": "Bilmeniz gereken her şey",
+    "q1": "Özel elbise ne kadar sürede hazır olur?",
+    "a1": "Özel elbiseler genellikle karmaşıklığa ve mevcut siparişlere göre 7-14 gün sürer.",
+    "q2": "Mevcut kıyafetler için tadilat yapıyor musunuz?",
+    "a2": "Evet, her türlü giysi için profesyonel tadilat ve onarım hizmeti sunuyoruz.",
+    "q3": "Çevrimiçi sipariş verip teslim alabilir miyim?",
+    "a3": "Evet! Sipariş ve teslimat seçeneklerini görüşmek için Telegram üzerinden bizimle iletişime geçin.",
+    "q4": "Hangi kumaşlarla çalışıyorsunuz?",
+    "a4": "İpek, atlas, adras, pamuk ve çeşitli modern kumaşlarla çalışıyoruz.",
+    "q5": "Etkinlikler için toplu sipariş alıyor musunuz?",
+    "a5": "Kesinlikle! Düğünler ve özel etkinlikler için toplu siparişlerde uzmanız.",
+    "q6": "Ölçülerimi nasıl gönderebilirim?",
+    "a6": "Atölyemizi ziyaret edebilir veya ölçü kılavuzumuzla Telegram üzerinden gönderebilirsiniz."
+  },
+  "products": {
+    "title": "Ürünlerimiz",
+    "subtitle": "Güzel koleksiyonumuzu keşfedin",
+    "search": "Ürün ara...",
+    "sort": "Sırala",
+    "sortOptions": {
+      "newest": "En Yeni",
+      "priceLow": "Fiyat: Düşükten Yükseğe",
+      "priceHigh": "Fiyat: Yüksekten Düşüğe"
+    },
+    "allCategories": "Tüm Kategoriler",
+    "noProducts": "Ürün bulunamadı",
+    "noProductsDesc": "Arama veya filtre kriterlerinizi değiştirmeyi deneyin",
+    "addToWishlist": "Favorilere Ekle",
+    "removeFromWishlist": "Favorilerden Çıkar",
+    "orderViaTelegram": "Telegram ile Sipariş Ver",
+    "call": "Ara",
+    "description": "Açıklama",
+    "sizes": "Mevcut Bedenler",
+    "customSize": "Özel",
+    "material": "Malzeme",
+    "careInstructions": "Bakım Talimatları",
+    "tags": {
+      "traditional": "Geleneksel",
+      "handmade": "El Yapımı",
+      "new": "Yeni",
+      "bestseller": "Çok Satan"
+    }
+  },
+  "services": {
+    "title": "Hizmetlerimiz",
+    "subtitle": "Profesyonel terzilik ve dikiş hizmetleri",
+    "cta": "Telegram ile Talep Gönder",
+    "custom": {
+      "title": "Özel Terzilik",
+      "description": "Mükemmel oturuş için bireysel ölçüler. Benzersiz vücut şeklinizi tamamlayan kıyafetler yaratıyoruz."
+    },
+    "national": {
+      "title": "Milli Elbise Dikimi",
+      "description": "Otantik teknikler ve premium kumaşlarla üretilen geleneksel Özbek elbiseleri."
+    },
+    "modern": {
+      "title": "Modern Elbise Dikimi",
+      "description": "Modern moda ile zamansız zarafeti harmanlayan çağdaş tasarımlar."
+    },
+    "alterations": {
+      "title": "Tadilat ve Onarım",
+      "description": "Kıyafetlerinize yeni hayat veren profesyonel tadilat ve onarım."
+    },
+    "bulk": {
+      "title": "Toplu Siparişler",
+      "description": "Düğünler, etkinlikler ve büyük grup siparişleri için özel fiyatlar."
+    }
+  },
+  "marketplace": {
+    "title": "Bizi mağazalarda bulun",
+    "subtitle": "Favori platformlarınızda ürünlerimizi alışveriş yapın",
+    "openMarketplace": "Mağazayı Aç",
+    "wildberries": "Rusya'nın en büyük çevrimiçi pazarında koleksiyonumuza göz atın",
+    "ozon": "OZON'da hızlı teslimatla ürünlerimizi keşfedin",
+    "uzum": "Uzum Market'te otantik Özbek modasını bulun",
+    "yandex": "Yandex Market'te katalogumuza göz atın"
+  },
+  "contact": {
+    "title": "Bize Ulaşın",
+    "subtitle": "Sizden haber almak isteriz",
+    "address": "Adres",
+    "phone": "Telefon",
+    "telegram": "Telegram",
+    "locationNote": "Tam konum Telegram üzerinden paylaşılacaktır",
+    "form": {
+      "name": "Adınız",
+      "email": "E-posta veya Telefon",
+      "message": "Mesajınız",
+      "submit": "Mesaj Gönder",
+      "success": "Mesaj başarıyla gönderildi!",
+      "error": "Lütfen tüm alanları doğru doldurun"
+    },
+    "map": {
+      "title": "Konumumuz",
+      "description": "Buhara Bölgesi, Condor İlçesi"
+    }
+  },
+  "footer": {
+    "quickLinks": "Hızlı Bağlantılar",
+    "contactInfo": "İletişim Bilgileri",
+    "followUs": "Bizi Takip Edin",
+    "comingSoon": "Yakında",
+    "rights": "Tüm hakları saklıdır",
+    "language": "Dil"
+  },
+  "common": {
+    "currency": "UZS",
+    "loading": "Yükleniyor...",
+    "viewAll": "Tümünü Gör",
+    "learnMore": "Daha Fazla"
+  }
+}

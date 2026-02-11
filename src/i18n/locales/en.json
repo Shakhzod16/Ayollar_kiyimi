@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "services": "Services",
+    "marketplace": "Marketplace",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Elegance in Every Stitch",
+    "subtitle": "Handcrafted traditional and national dresses celebrating timeless feminine beauty",
+    "cta_products": "View Products",
+    "cta_contact": "Contact Us"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Crafting Beauty Since 2021",
+    "description": "YATT Fotima Ibragimovna is a women's clothing atelier specializing in traditional and national dresses. Based in Bukhara, we combine centuries-old sewing traditions with modern elegance to create unique pieces that celebrate our rich cultural heritage.",
+    "established": "Established 2021"
+  },
+  "categories": {
+    "title": "Our Collections",
+    "subtitle": "Explore our carefully curated categories",
+    "national": "National Dresses",
+    "modern": "Modern Dresses",
+    "sets": "Two-piece Sets",
+    "accessories": "Accessories"
+  },
+  "whyUs": {
+    "title": "Why Choose Us",
+    "subtitle": "Quality craftsmanship in every detail",
+    "quality": {
+      "title": "Premium Quality",
+      "description": "We use only the finest fabrics and materials for lasting beauty"
+    },
+    "custom": {
+      "title": "Custom Sizing",
+      "description": "Perfect fit guaranteed with individual measurements"
+    },
+    "traditional": {
+      "title": "Traditional Style",
+      "description": "Authentic designs honoring our cultural heritage"
+    },
+    "detail": {
+      "title": "Careful Details",
+      "description": "Every stitch is placed with precision and love"
+    }
+  },
+  "bestSellers": {
+    "title": "Best Sellers",
+    "subtitle": "Our most loved pieces"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Real stories from satisfied customers"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know",
+    "q1": "How long does it take to make a custom dress?",
+    "a1": "Custom dresses typically take 7-14 days depending on complexity and current orders.",
+    "q2": "Do you offer alterations for existing clothes?",
+    "a2": "Yes, we provide professional alterations and repairs for all types of clothing.",
+    "q3": "Can I order online and have it delivered?",
+    "a3": "Yes! Contact us via Telegram to discuss your order and delivery options.",
+    "q4": "What fabrics do you work with?",
+    "a4": "We work with silk, atlas, adras, cotton, and various modern fabrics.",
+    "q5": "Do you take bulk orders for events?",
+    "a5": "Absolutely! We specialize in bulk orders for weddings and special events.",
+    "q6": "How do I provide my measurements?",
+    "a6": "You can visit our atelier or send measurements via Telegram with our measurement guide."
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Discover our beautiful collection",
+    "search": "Search products...",
+    "sort": "Sort by",
+    "sortOptions": {
+      "newest": "Newest",
+      "priceLow": "Price: Low to High",
+      "priceHigh": "Price: High to Low"
+    },
+    "allCategories": "All Categories",
+    "noProducts": "No products found",
+    "noProductsDesc": "Try adjusting your search or filter criteria",
+    "addToWishlist": "Add to Wishlist",
+    "removeFromWishlist": "Remove from Wishlist",
+    "orderViaTelegram": "Order via Telegram",
+    "call": "Call Now",
+    "description": "Description",
+    "sizes": "Available Sizes",
+    "customSize": "Custom",
+    "material": "Material",
+    "careInstructions": "Care Instructions",
+    "tags": {
+      "traditional": "Traditional",
+      "handmade": "Handmade",
+      "new": "New",
+      "bestseller": "Best Seller"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Professional tailoring and sewing services",
+    "cta": "Send Request via Telegram",
+    "custom": {
+      "title": "Custom Tailoring",
+      "description": "Individual measurements for the perfect fit. We create clothes that complement your unique body shape."
+    },
+    "national": {
+      "title": "National Dress Sewing",
+      "description": "Traditional Uzbek dresses crafted with authentic techniques and premium fabrics."
+    },
+    "modern": {
+      "title": "Modern Dress Sewing",
+      "description": "Contemporary designs that blend modern fashion with timeless elegance."
+    },
+    "alterations": {
+      "title": "Alterations & Repair",
+      "description": "Professional alterations and repairs to give your clothes new life."
+    },
+    "bulk": {
+      "title": "Bulk Orders",
+      "description": "Special rates for weddings, events, and large group orders."
+    }
+  },
+  "marketplace": {
+    "title": "Find Us on Marketplaces",
+    "subtitle": "Shop our products on your favorite platforms",
+    "openMarketplace": "Open Marketplace",
+    "wildberries": "Shop our collection on Russia's largest online marketplace",
+    "ozon": "Discover our products on OZON with fast delivery",
+    "uzum": "Find authentic Uzbek fashion on Uzum Market",
+    "yandex": "Browse our catalog on Yandex Market"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you",
+    "address": "Address",
+    "phone": "Phone",
+    "telegram": "Telegram",
+    "locationNote": "Exact location will be shared via Telegram",
+    "form": {
+      "name": "Your Name",
+      "email": "Email or Phone",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "success": "Message sent successfully!",
+      "error": "Please fill all fields correctly"
+    },
+    "map": {
+      "title": "Our Location",
+      "description": "Bukhara Region, Jondor District"
+    }
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "followUs": "Follow Us",
+    "comingSoon": "Coming Soon",
+    "rights": "All rights reserved",
+    "language": "Language"
+  },
+  "common": {
+    "currency": "UZS",
+    "loading": "Loading...",
+    "viewAll": "View All",
+    "learnMore": "Learn More"
+  }
+}

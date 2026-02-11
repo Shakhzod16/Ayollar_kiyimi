@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "services": "Services",
+    "marketplace": "Boutiques",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "L'élégance dans chaque couture",
+    "subtitle": "Robes traditionnelles et nationales faites à la main célébrant la beauté féminine intemporelle",
+    "cta_products": "Voir les produits",
+    "cta_contact": "Nous contacter"
+  },
+  "about": {
+    "title": "À propos",
+    "subtitle": "Créons la beauté depuis 2021",
+    "description": "YATT Fotima Ibragimovna est un atelier de vêtements pour femmes spécialisé dans les robes traditionnelles et nationales. Basé à Boukhara, nous combinons des traditions de couture séculaires avec l'élégance moderne pour créer des pièces uniques qui célèbrent notre riche patrimoine culturel.",
+    "established": "Établi en 2021"
+  },
+  "categories": {
+    "title": "Nos collections",
+    "subtitle": "Explorez nos catégories soigneusement sélectionnées",
+    "national": "Robes nationales",
+    "modern": "Robes modernes",
+    "sets": "Ensembles deux pièces",
+    "accessories": "Accessoires"
+  },
+  "whyUs": {
+    "title": "Pourquoi nous choisir",
+    "subtitle": "Un savoir-faire de qualité dans chaque détail",
+    "quality": {
+      "title": "Qualité Premium",
+      "description": "Nous utilisons uniquement les meilleurs tissus et matériaux"
+    },
+    "custom": {
+      "title": "Taille sur mesure",
+      "description": "Ajustement parfait garanti avec des mesures individuelles"
+    },
+    "traditional": {
+      "title": "Style traditionnel",
+      "description": "Designs authentiques honorant notre patrimoine culturel"
+    },
+    "detail": {
+      "title": "Attention aux détails",
+      "description": "Chaque point est placé avec précision et amour"
+    }
+  },
+  "bestSellers": {
+    "title": "Meilleures ventes",
+    "subtitle": "Nos pièces les plus aimées"
+  },
+  "testimonials": {
+    "title": "Ce que disent nos clients",
+    "subtitle": "Histoires vraies de clients satisfaits"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "subtitle": "Tout ce que vous devez savoir",
+    "q1": "Combien de temps faut-il pour créer une robe sur mesure?",
+    "a1": "Les robes sur mesure prennent généralement 7 à 14 jours selon la complexité et les commandes en cours.",
+    "q2": "Proposez-vous des retouches pour les vêtements existants?",
+    "a2": "Oui, nous fournissons des retouches professionnelles et des réparations pour tous types de vêtements.",
+    "q3": "Puis-je commander en ligne avec livraison?",
+    "a3": "Oui! Contactez-nous via Telegram pour discuter de votre commande et des options de livraison.",
+    "q4": "Avec quels tissus travaillez-vous?",
+    "a4": "Nous travaillons avec la soie, l'atlas, l'adras, le coton et divers tissus modernes.",
+    "q5": "Acceptez-vous les commandes groupées pour les événements?",
+    "a5": "Absolument! Nous sommes spécialisés dans les commandes groupées pour les mariages et événements spéciaux.",
+    "q6": "Comment fournir mes mesures?",
+    "a6": "Vous pouvez visiter notre atelier ou envoyer vos mesures via Telegram avec notre guide de mesure."
+  },
+  "products": {
+    "title": "Nos produits",
+    "subtitle": "Découvrez notre belle collection",
+    "search": "Rechercher des produits...",
+    "sort": "Trier par",
+    "sortOptions": {
+      "newest": "Plus récents",
+      "priceLow": "Prix: croissant",
+      "priceHigh": "Prix: décroissant"
+    },
+    "allCategories": "Toutes les catégories",
+    "noProducts": "Aucun produit trouvé",
+    "noProductsDesc": "Essayez d'ajuster vos critères de recherche ou de filtre",
+    "addToWishlist": "Ajouter aux favoris",
+    "removeFromWishlist": "Retirer des favoris",
+    "orderViaTelegram": "Commander via Telegram",
+    "call": "Appeler",
+    "description": "Description",
+    "sizes": "Tailles disponibles",
+    "customSize": "Sur mesure",
+    "material": "Matériau",
+    "careInstructions": "Instructions d'entretien",
+    "tags": {
+      "traditional": "Traditionnel",
+      "handmade": "Fait main",
+      "new": "Nouveau",
+      "bestseller": "Meilleure vente"
+    }
+  },
+  "services": {
+    "title": "Nos services",
+    "subtitle": "Services professionnels de couture et confection",
+    "cta": "Envoyer une demande via Telegram",
+    "custom": {
+      "title": "Confection sur mesure",
+      "description": "Mesures individuelles pour un ajustement parfait. Nous créons des vêtements qui complètent votre silhouette unique."
+    },
+    "national": {
+      "title": "Confection de robes nationales",
+      "description": "Robes ouzbèkes traditionnelles confectionnées avec des techniques authentiques et des tissus premium."
+    },
+    "modern": {
+      "title": "Confection de robes modernes",
+      "description": "Designs contemporains alliant mode moderne et élégance intemporelle."
+    },
+    "alterations": {
+      "title": "Retouches et réparations",
+      "description": "Retouches et réparations professionnelles pour donner une nouvelle vie à vos vêtements."
+    },
+    "bulk": {
+      "title": "Commandes groupées",
+      "description": "Tarifs spéciaux pour mariages, événements et grandes commandes de groupe."
+    }
+  },
+  "marketplace": {
+    "title": "Retrouvez-nous sur les marketplaces",
+    "subtitle": "Achetez nos produits sur vos plateformes préférées",
+    "openMarketplace": "Ouvrir la boutique",
+    "wildberries": "Notre collection sur le plus grand marketplace en ligne de Russie",
+    "ozon": "Découvrez nos produits sur OZON avec livraison rapide",
+    "uzum": "Trouvez la mode ouzbèke authentique sur Uzum Market",
+    "yandex": "Parcourez notre catalogue sur Yandex Market"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Nous serions ravis de vous entendre",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "telegram": "Telegram",
+    "locationNote": "L'emplacement exact sera partagé via Telegram",
+    "form": {
+      "name": "Votre nom",
+      "email": "Email ou téléphone",
+      "message": "Votre message",
+      "submit": "Envoyer le message",
+      "success": "Message envoyé avec succès!",
+      "error": "Veuillez remplir tous les champs correctement"
+    },
+    "map": {
+      "title": "Notre emplacement",
+      "description": "Région de Boukhara, District de Jondor"
+    }
+  },
+  "footer": {
+    "quickLinks": "Liens rapides",
+    "contactInfo": "Coordonnées",
+    "followUs": "Suivez-nous",
+    "comingSoon": "Bientôt disponible",
+    "rights": "Tous droits réservés",
+    "language": "Langue"
+  },
+  "common": {
+    "currency": "UZS",
+    "loading": "Chargement...",
+    "viewAll": "Voir tout",
+    "learnMore": "En savoir plus"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "products": "Mahsulotlar",
+    "services": "Xizmatlar",
+    "marketplace": "Do'konlar",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "title": "Har bir tikuvda nafislik",
+    "subtitle": "Ayollik go'zalligini ulug'lovchi an'anaviy va milliy liboslar",
+    "cta_products": "Mahsulotlarni ko'rish",
+    "cta_contact": "Bog'lanish"
+  },
+  "about": {
+    "title": "Biz haqimizda",
+    "subtitle": "2021-yildan beri go'zallik yaratamiz",
+    "description": "YATT Fotima Ibragimovna - an'anaviy va milliy liboSlarga ixtisoslashgan ayollar kiyimi atelyesi. Buxoroda joylashgan, biz asrlar davomida shakllangan tikuvchilik an'analarini zamonaviy nafislik bilan uyg'unlashtirib, boy madaniy merosimizni ulug'laydigan noyob liboslar yaratamiz.",
+    "established": "2021-yilda tashkil etilgan"
+  },
+  "categories": {
+    "title": "Bizning kolleksiyalar",
+    "subtitle": "Ehtiyotkorlik bilan tanlangan turkumlarni ko'ring",
+    "national": "Milliy liboslar",
+    "modern": "Zamonaviy liboslar",
+    "sets": "Ikki qismli to'plamlar",
+    "accessories": "Aksessuarlar"
+  },
+  "whyUs": {
+    "title": "Nega bizni tanlash kerak",
+    "subtitle": "Har bir tafsilotda sifatli hunarmandchilik",
+    "quality": {
+      "title": "Yuqori sifat",
+      "description": "Biz faqat eng yaxshi matolar va materiallardan foydalanamiz"
+    },
+    "custom": {
+      "title": "Individual o'lcham",
+      "description": "Individual o'lchovlar bilan mukammal o'tirish kafolatlanadi"
+    },
+    "traditional": {
+      "title": "An'anaviy uslub",
+      "description": "Madaniy merosimizni hurmat qiluvchi haqiqiy dizaynlar"
+    },
+    "detail": {
+      "title": "Ehtiyotkorlik bilan ishlash",
+      "description": "Har bir tikuv aniqlik va mehr bilan qo'yiladi"
+    }
+  },
+  "bestSellers": {
+    "title": "Eng ko'p sotilganlar",
+    "subtitle": "Eng sevimli liboslarimiz"
+  },
+  "testimonials": {
+    "title": "Mijozlarimiz fikri",
+    "subtitle": "Mamnun mijozlardan haqiqiy hikoyalar"
+  },
+  "faq": {
+    "title": "Ko'p beriladigan savollar",
+    "subtitle": "Bilishingiz kerak bo'lgan hamma narsa",
+    "q1": "Buyurtma bo'yicha libos tikish qancha vaqt oladi?",
+    "a1": "Buyurtma bo'yicha liboslar odatda murakkablik va joriy buyurtmalarga qarab 7-14 kun davom etadi.",
+    "q2": "Mavjud kiyimlarni tuzatish xizmati bormi?",
+    "a2": "Ha, biz barcha turdagi kiyimlar uchun professional ta'mirlash va tuzatish xizmatlarini taqdim etamiz.",
+    "q3": "Onlayn buyurtma berib, yetkazib olish mumkinmi?",
+    "a3": "Ha! Buyurtma va yetkazib berish haqida Telegram orqali bog'laning.",
+    "q4": "Qanday matolar bilan ishlaysiz?",
+    "a4": "Biz ipak, atlas, adras, paxta va turli zamonaviy matolar bilan ishlaymiz.",
+    "q5": "Tadbirlar uchun ommaviy buyurtmalar qabul qilasizmi?",
+    "a5": "Albatta! Biz to'ylar va maxsus tadbirlar uchun ommaviy buyurtmalarga ixtisoslashganmiz.",
+    "q6": "O'lchovlarimni qanday berishim mumkin?",
+    "a6": "Atelyemizga tashrif buyurishingiz yoki o'lchov yo'riqnomamiz bilan Telegram orqali yuborishingiz mumkin."
+  },
+  "products": {
+    "title": "Bizning mahsulotlar",
+    "subtitle": "Go'zal kolleksiyamizni kashf eting",
+    "search": "Mahsulotlarni qidirish...",
+    "sort": "Saralash",
+    "sortOptions": {
+      "newest": "Eng yangi",
+      "priceLow": "Narx: pastdan yuqoriga",
+      "priceHigh": "Narx: yuqoridan pastga"
+    },
+    "allCategories": "Barcha turkumlar",
+    "noProducts": "Mahsulotlar topilmadi",
+    "noProductsDesc": "Qidiruv yoki filtr mezonlarini o'zgartirib ko'ring",
+    "addToWishlist": "Sevimlilar ro'yxatiga qo'shish",
+    "removeFromWishlist": "Sevimlilar ro'yxatidan olib tashlash",
+    "orderViaTelegram": "Telegram orqali buyurtma berish",
+    "call": "Qo'ng'iroq qilish",
+    "description": "Tavsif",
+    "sizes": "Mavjud o'lchamlar",
+    "customSize": "Buyurtma",
+    "material": "Material",
+    "careInstructions": "Parvarish ko'rsatmalari",
+    "tags": {
+      "traditional": "An'anaviy",
+      "handmade": "Qo'lda tikilgan",
+      "new": "Yangi",
+      "bestseller": "Eng sotilgan"
+    }
+  },
+  "services": {
+    "title": "Bizning xizmatlar",
+    "subtitle": "Professional tikuvchilik xizmatlari",
+    "cta": "Telegram orqali so'rov yuborish",
+    "custom": {
+      "title": "Individual tikuv",
+      "description": "Mukammal o'tirish uchun individual o'lchovlar. Biz sizning noyob tana shaklingizga mos keladigan kiyimlar yaratamiz."
+    },
+    "national": {
+      "title": "Milliy liboslar tikish",
+      "description": "Haqiqiy usullar va premium matolar bilan tikilgan an'anaviy o'zbek liboSlari."
+    },
+    "modern": {
+      "title": "Zamonaviy liboslar tikish",
+      "description": "Zamonaviy moda va abadiy nafislikni uyg'unlashtirgan dizaynlar."
+    },
+    "alterations": {
+      "title": "Ta'mirlash va tuzatish",
+      "description": "Kiyimlaringizga yangi hayot bag'ishlaydigan professional ta'mirlash."
+    },
+    "bulk": {
+      "title": "Ommaviy buyurtmalar",
+      "description": "To'ylar, tadbirlar va katta guruh buyurtmalari uchun maxsus narxlar."
+    }
+  },
+  "marketplace": {
+    "title": "Bizni do'konlarda toping",
+    "subtitle": "Sevimli platformalaringizda mahsulotlarimizni xarid qiling",
+    "openMarketplace": "Do'konni ochish",
+    "wildberries": "Rossiyaning eng katta onlayn do'konida kolleksiyamizni ko'ring",
+    "ozon": "OZON'da tez yetkazib berish bilan mahsulotlarimizni kashf eting",
+    "uzum": "Uzum Market'da haqiqiy o'zbek modasini toping",
+    "yandex": "Yandex Market'da katalogimizni ko'ring"
+  },
+  "contact": {
+    "title": "Biz bilan bog'laning",
+    "subtitle": "Sizni eshitishdan xursand bo'lamiz",
+    "address": "Manzil",
+    "phone": "Telefon",
+    "telegram": "Telegram",
+    "locationNote": "Aniq manzil Telegram orqali yuboriladi",
+    "form": {
+      "name": "Ismingiz",
+      "email": "Email yoki telefon",
+      "message": "Xabaringiz",
+      "submit": "Xabar yuborish",
+      "success": "Xabar muvaffaqiyatli yuborildi!",
+      "error": "Iltimos, barcha maydonlarni to'g'ri to'ldiring"
+    },
+    "map": {
+      "title": "Bizning joylashuvimiz",
+      "description": "Buxoro viloyati, Jondor tumani"
+    }
+  },
+  "footer": {
+    "quickLinks": "Tezkor havolalar",
+    "contactInfo": "Aloqa ma'lumotlari",
+    "followUs": "Bizni kuzating",
+    "comingSoon": "Tez kunda",
+    "rights": "Barcha huquqlar himoyalangan",
+    "language": "Til"
+  },
+  "common": {
+    "currency": "so'm",
+    "loading": "Yuklanmoqda...",
+    "viewAll": "Hammasini ko'rish",
+    "learnMore": "Batafsil"
+  }
+}

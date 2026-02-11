@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	:root {
+		/* Warm, elegant palette for women's fashion */
+		--background: 40 20% 98%;
+		--foreground: 30 10% 15%;
+
+		--card: 40 20% 99%;
+		--card-foreground: 30 10% 15%;
+
+		--popover: 40 20% 99%;
+		--popover-foreground: 30 10% 15%;
+
+		/* Warm terracotta - evokes traditional Uzbek textiles */
+		--primary: 15 65% 55%;
+		--primary-foreground: 40 20% 98%;
+
+		/* Soft cream */
+		--secondary: 40 30% 95%;
+		--secondary-foreground: 30 10% 20%;
+
+		/* Muted warm tones */
+		--muted: 40 15% 93%;
+		--muted-foreground: 30 10% 45%;
+
+		/* Subtle rose accent */
+		--accent: 350 35% 92%;
+		--accent-foreground: 350 40% 35%;
+
+		--destructive: 0 84.2% 60.2%;
+		--destructive-foreground: 40 20% 98%;
+
+		--border: 40 20% 88%;
+		--input: 40 20% 88%;
+		--ring: 15 65% 55%;
+
+		--radius: 0.75rem;
+
+		/* Custom tokens */
+		--font-display: 'Cormorant Garamond', serif;
+		--font-body: 'Inter', sans-serif;
+
+		/* Shadows */
+		--shadow-soft: 0 2px 20px -2px hsl(30 10% 15% / 0.08);
+		--shadow-card: 0 4px 30px -4px hsl(30 10% 15% / 0.1);
+		--shadow-elevated: 0 8px 40px -8px hsl(30 10% 15% / 0.15);
+
+		/* Gradients */
+		--gradient-hero: linear-gradient(135deg, hsl(40 30% 97%) 0%, hsl(350 30% 96%) 100%);
+		--gradient-warm: linear-gradient(135deg, hsl(15 65% 55%) 0%, hsl(25 70% 60%) 100%);
+		--gradient-overlay: linear-gradient(180deg, transparent 0%, hsl(30 10% 15% / 0.6) 100%);
+
+		--sidebar-background: 40 20% 98%;
+		--sidebar-foreground: 30 10% 25%;
+		--sidebar-primary: 15 65% 55%;
+		--sidebar-primary-foreground: 40 20% 98%;
+		--sidebar-accent: 40 30% 95%;
+		--sidebar-accent-foreground: 30 10% 20%;
+		--sidebar-border: 40 20% 88%;
+		--sidebar-ring: 15 65% 55%;
+	}
+
+	.dark {
+		--background: 30 15% 8%;
+		--foreground: 40 20% 95%;
+
+		--card: 30 15% 10%;
+		--card-foreground: 40 20% 95%;
+
+		--popover: 30 15% 10%;
+		--popover-foreground: 40 20% 95%;
+
+		--primary: 15 60% 60%;
+		--primary-foreground: 30 15% 8%;
+
+		--secondary: 30 15% 15%;
+		--secondary-foreground: 40 20% 95%;
+
+		--muted: 30 15% 18%;
+		--muted-foreground: 40 15% 60%;
+
+		--accent: 350 25% 18%;
+		--accent-foreground: 350 40% 80%;
+
+		--destructive: 0 62.8% 50%;
+		--destructive-foreground: 40 20% 98%;
+
+		--border: 30 15% 20%;
+		--input: 30 15% 20%;
+		--ring: 15 60% 60%;
+
+		--sidebar-background: 30 15% 8%;
+		--sidebar-foreground: 40 20% 90%;
+		--sidebar-primary: 15 60% 60%;
+		--sidebar-primary-foreground: 30 15% 8%;
+		--sidebar-accent: 30 15% 15%;
+		--sidebar-accent-foreground: 40 20% 90%;
+		--sidebar-border: 30 15% 20%;
+		--sidebar-ring: 15 60% 60%;
+	}
+}
+
+@layer base {
+	* {
+		@apply border-border;
+	}
+
+	html {
+		scroll-behavior: smooth;
+	}
+
+	body {
+		@apply bg-background text-foreground font-body antialiased;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		@apply font-display;
+	}
+}
+
+@layer components {
+	.container-custom {
+		@apply w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+	}
+
+	.section-padding {
+		@apply py-16 sm:py-20 lg:py-24;
+	}
+
+	.text-gradient {
+		@apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-[hsl(25,70%,60%)];
+	}
+
+	.card-hover {
+		@apply transition-all duration-300 hover:shadow-[var(--shadow-elevated)] hover:-translate-y-1;
+	}
+
+	.btn-primary {
+		@apply bg-primary text-primary-foreground hover:opacity-90 transition-opacity;
+	}
+
+	.btn-outline {
+		@apply border border-foreground/20 hover:border-foreground/40 transition-colors;
+	}
+
+	.link-underline {
+		@apply relative after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-current after:transition-all hover:after:w-full;
+	}
+}
+
+@layer utilities {
+	.font-display {
+		font-family: var(--font-display);
+	}
+
+	.font-body {
+		font-family: var(--font-body);
+	}
+}
